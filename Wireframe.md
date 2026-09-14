@@ -9,4 +9,4 @@ Digital Wireframe
 
 The digital wireframe was recreated in Figma based on the original paper design. The digital version helped organize the layout and make changes before beginning development.
 
-https://www.figma.com/make/TMDcjp4MAlyR8mG2pCi6lV/Screen-Navigation-Setup?t=bCHTRXskELNn4iXg-1
+https://syrup-penny-86177067.figma.site
