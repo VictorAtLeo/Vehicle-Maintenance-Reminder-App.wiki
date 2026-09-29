@@ -65,17 +65,39 @@ VII. Project Goals
 	C. Allow users to track aftermarket parts and modifications that may not be included in standard maintenance schedules. 
 	D. Provide useful reminders for upcoming vehicle services. 
 	E. Keep maintenance, repair, and modification information organized in one application. 
-	F. Develop the application using proper software development practices throughout the term. 
-VIII. References 
+	F. Develop the application using proper software development practices throughout the term.
 
-Android Developers. (n.d.-a). Meet Android Studio.
-https://developer.android.com/studio/intro 
+VIII. Version Changelog 
+	A. Version 1.0: Initial Project Outline
+		1. Defined the Vehicle Maintenance Reminder application. 
+		2. Identified the problem of keeping track of regular vehicle maintenance. 
+		3. Identified Android Studio, Java, and Firebase as potential development technologies. 
+		4. Planned the application's primary functionality and overall design. 
+	B. Version 1.1: Wireframe Development 
+		1. Created an initial physical wireframe using pen and paper. 
+		2. Planned the Home, Vehicles, Vehicle Details, Add Maintenance, and Maintenance History screens. 
+		3. Recreated the physical wireframe digitally using Figma. 
+		4. Added the ability to track aftermarket parts and vehicle modifications as part of the planned functionality. 
+	C. Version 1.2: Current Development 
+		1. Completed the initial physical and digital wireframes. 
+		2. Finalized the basic layout and navigation planned for the application. 
+		3. Began transitioning from the design phase toward application development. 
+		4. Updated the project documentation to reflect the current application design and functionality. 
+	D. Future Updates 
+		1. Develop the application interface in Android Studio. 
+		2. Implement vehicle, maintenance, and modification tracking. 
+		3. Implement maintenance reminders. 
+		4. Add data storage for vehicle and maintenance information. 
+		5. Test the application's functionality and correct problems. 
+		6. Continue updating the GitHub README as development progresses. 
+		7. Prepare the completed application for final submission in Module 8. 
 
-Android Developers. (n.d.-b). Developer workflow basics.
-https://developer.android.com/studio/workflow 
-
-Firebase. (n.d.). Add Firebase to your Android project.
-https://firebase.google.com/docs/android/setup 
-
-Yale University. (n.d.). Wireframes. Usability & Digital Accessibility.
-https://usability.yale.edu/ux/build/design-documentation/wireframes 
+IX. References 
+	A. Android Developers. (n.d.-a). Meet Android Studio.
+	   https://developer.android.com/studio/intro 
+	B. Android Developers. (n.d.-b). Developer workflow basics.
+	   https://developer.android.com/studio/workflow 
+	C. Firebase. (n.d.). Add Firebase to your Android project.
+	   https://firebase.google.com/docs/android/setup 
+	D. Yale University. (n.d.). Wireframes. Usability & Digital Accessibility.
+	   https://usability.yale.edu/ux/build/design-documentation/wireframes 
